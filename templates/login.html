@@ -1,0 +1,37 @@
+{% extends "layout.html" %}
+{% block title %}
+Student Flask App with CRUD
+{% endblock %}
+
+{% block content %}
+<style>
+    .gnana{
+        width: 300px;
+        margin: 1px;
+        border:10px;        
+        padding: 20px; /* Add padding */
+        background-color:rgb(128, 0, 0); /* Add background color */
+      
+    }
+</style>
+<center>
+<h1>WELCOME TO TEAM 7 LOGIN FORM</h1>
+{% if error %}
+    <p style="color: red;">{{ error }}</p>
+{% endif %}
+<form action="/login" method="POST" class="navya">
+    <div>
+        <label for="loginid">Login ID:</label>
+        <input type="text" id="loginid" name="loginid" required>
+    </div>
+    <div>
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" required>
+    </div>
+    <button type="submit">Login</button>
+</form></center>
+
+{% endblock %}
+
+
+
